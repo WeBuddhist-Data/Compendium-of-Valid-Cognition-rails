@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "8896e91e801fbab2",
+        "id": "2c7cd3cb69abd604",
         "type": "tabs",
         "children": [
           {
-            "id": "d066ca5c15f520a5",
+            "id": "c6e5cb59967f0060",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "README.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "README"
+              "title": "New tab"
             }
           }
         ]
@@ -201,8 +194,9 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "d066ca5c15f520a5",
+  "active": "c6e5cb59967f0060",
   "lastOpenFiles": [
+    "README.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
     "gemini-scribe/Background-Tasks",
@@ -215,7 +209,6 @@
     "CLAUDE.md",
     "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__/tipitaka_org_atthakatha.cpython-310.pyc",
     "4-SYSTEM/Skills/json-to-commentary/scripts/converters/tipitaka_org_atthakatha.py",
-    "4-SYSTEM/Skills/json-to-commentary/scripts/converters/__pycache__",
     "4-SYSTEM/Skills/epub-to-markdown/converters/README.md",
     "4-SYSTEM/Skills/verse-context/SKILL.md",
     "4-SYSTEM/Skills/vault-audit/SKILL.md",
