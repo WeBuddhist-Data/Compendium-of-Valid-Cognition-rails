@@ -4,16 +4,16 @@
     "type": "split",
     "children": [
       {
-        "id": "2c7cd3cb69abd604",
+        "id": "152f8025c254cd4b",
         "type": "tabs",
         "children": [
           {
-            "id": "c6e5cb59967f0060",
+            "id": "86dfd947f4da5eff",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md",
+                "file": "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།"
+              "title": "ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།"
             }
           }
         ]
@@ -201,12 +201,14 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "c6e5cb59967f0060",
+  "active": "86dfd947f4da5eff",
   "lastOpenFiles": [
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྒྱན།.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་འགྲེལ་བཤད། ཇི་ནེནྡྲ་བུདྡྷི།.md",
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྒྱན།.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
+    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
+    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས་རྩ་བ་བོད་02.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།.md",
     "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས_རྩ་བ_བོད_02_ཀ.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
@@ -236,8 +238,6 @@
     "4-SYSTEM/Skills/json-to-source-text/SKILL.md",
     "4-SYSTEM/Skills/local-wiki-article/SKILL.md",
     "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
-    "4-SYSTEM/Skills/glossary-select/SKILL.md",
-    "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md"
+    "4-SYSTEM/Skills/glossary-select/SKILL.md"
   ]
 }
