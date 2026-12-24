@@ -11,10 +11,17 @@
             "id": "c6e5cb59967f0060",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས_རྩ་བ_བོད_02_ཀ.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "ཚད་མ་ཀུན་བཏུས_རྩ་བ_བོད_02_ཀ"
             }
           }
         ]
@@ -196,6 +203,12 @@
   },
   "active": "c6e5cb59967f0060",
   "lastOpenFiles": [
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།.md",
+    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས_རྩ་བ_བོད_02_ཀ.md",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྒྱན།.md",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་འགྲེལ་བཤད། ཇི་ནེནྡྲ་བུདྡྷི།.md",
     "gemini-scribe/Scheduled-Tasks/Runs",
     "gemini-scribe/Skills",
     "gemini-scribe/Background-Tasks",
@@ -225,11 +238,6 @@
     "4-SYSTEM/Skills/json-to-commentary/SKILL.md",
     "4-SYSTEM/Skills/glossary-select/SKILL.md",
     "4-SYSTEM/Skills/interlinear-gloss/SKILL.md",
-    "4-SYSTEM/Skills/glossary-combine/SKILL.md",
-    "4-SYSTEM/Skills/glossary-extract-raw/SKILL.md",
-    "4-SYSTEM/Skills/format-commentary/SKILL.md",
-    "4-SYSTEM/Skills/format-root-text/SKILL.md",
-    "4-SYSTEM/Skills/epub-to-markdown/SKILL.md",
-    "4-SYSTEM/Skills/create-skill/SKILL.md"
+    "4-SYSTEM/Skills/glossary-combine/SKILL.md"
   ]
 }
