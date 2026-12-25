@@ -189,9 +189,7 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false,
-      "gemini-scribe:Gemini Scribe: Agent Mode": false,
-      "footnote-list:Open footnote list": false
+      "obsidian-git:Open Git source control": false
     }
   },
   "active": "4674e7e744a8a419",
