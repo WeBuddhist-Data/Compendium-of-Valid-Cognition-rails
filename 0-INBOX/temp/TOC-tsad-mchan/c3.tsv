@@ -1,0 +1,38 @@
+303	དེ་ལ་སྒྲ་གཞན་སེལ་བས་ཡིན་པར་སྟོན་པ་ལ	སྒྲ་གཞན་སེལ་བས་ཡིན་པར་སྟོན་པ	B	-
+305	བསྡུ་བའི་ཚིགས་སུ་བཅད་པའོ	བསྡུ་བའི་ཚིགས་སུ་བཅད་པ	D	closing marker of a summary verse (ends a stretch, opens nothing); parent -
+323	སེལ་བའི་དོན་བསྡུ་བའི་ཚིགས་སུ་བཅད་པའོ	སེལ་བའི་དོན་བསྡུ་བའི་ཚིགས་སུ་བཅད་པ	D	closing marker of a named summary verse; parent -
+327	དང་པོ་ལྟར་ན་མི་འཐད་དེ	ཡན་ལག་དང་ཡན་ལག་ཅན་རྫས་གཅིག་ཡིན	D	first arm of the dilemma on this line (གཅིག་ཡིན་ནམ་ཐ་དད་ཡིན); recorded only because its second arm has a heading formula at 331
+331	གཉིས་པ་ཡན་ལག་དང་ཡན་ལག་ཅན་ཐ་དད་དགག	ཡན་ལག་དང་ཡན་ལག་ཅན་ཐ་དད་དགག་པ	A	second arm of the dilemma stated at 327
+339	ཞེས་བྱ་བ་བར་སྐབས་ཀྱི་ཚིགས་སུ་བཅད	བར་སྐབས་ཀྱི་ཚིགས་སུ་བཅད་པ	D	closing marker of an interim summary verse; parent -
+345	ཞེས་བྱ་བ་བསྡུ་བའི་ཚིགས་སུ་བཅད	བསྡུ་བའི་ཚིགས་སུ་བཅད་པ	D	closing marker of a summary verse; parent -
+355	ཞེས་བྱ་བ་བར་སྐབས་ཀྱི་ཚིགས་སུ་བཅད	བར་སྐབས་ཀྱི་ཚིགས་སུ་བཅད་པ	D	closing marker of an interim summary verse; parent -
+387	དེ་ལ་རིགས་སྒྲ་ནི་ལ་ལར	རིགས་སྒྲ	D	content classification: first of the two words named at 385 (རིགས་སྒྲ་དང་ཚོགས་པ་བརྗོད་པའི་སྒྲ་གཉིས)
+387	ཚོགས་པ་བརྗོད་པའི་སྒྲ་ཡང་སྐབས་སུ	ཚོགས་པ་བརྗོད་པའི་སྒྲ	D	content classification: second of the two words named at 385
+391	གཞན་སེལ་བརྟགས་པའི་ལེའུ་སྟེ་ལྔ་པའོ	གཞན་སེལ་བརྟགས་པའི་ལེའུ	C	colophon of chapter 5
+393	ཚད་མ་ལྟར་སྣང་བསྟན་པས་ཅི་བྱ་ན	ཚད་མ་ལྟར་སྣང་བསྟན་པ	D	question-form opening right after the chapter 5 colophon; not a standard heading formula
+393	དེ་ལ་ལྟག་ཆོད་ལ་ནི་རྗེས་མཐུན་ལན་གྱི	ལྟག་ཆོད	B	-
+395	ལྟག་ཆོད་བཅུ་བཞིའི་ངོ་བོ	ལྟག་ཆོད་བཅུ་བཞིའི་ངོ་བོ	A	announces the fourteen; under ལྟག་ཆོད (393)
+395	ཕྲད་དང་མ་ཕྲད་དག་དང་མཚུངས་པའི	ཕྲད་དང་མ་ཕྲད་དག་དང་མཚུངས་པའི་ལྟག་ཆོད	A	1st of the fourteen (395)
+395	གཉིས་པ་དུས་གསུམ་མཚུངས་པ་ནི	དུས་གསུམ་མཚུངས་པ	A	2nd of the fourteen (395)
+399	གསུམ་པ་རྟག་པ་མཚུངས་པ་ནི	རྟག་པ་མཚུངས་པ	A	3rd of the fourteen (395)
+401	བཞི་པ་མ་བརྗོད་པ་དང་མཚུངས་པའི	མ་བརྗོད་པ་དང་མཚུངས་པའི་ལྟག་ཆོད	A	4th of the fourteen (395)
+403	ལྔ་པ་མ་སྐྱེས་པ་དང་མཚུངས་པའི	མ་སྐྱེས་པ་དང་མཚུངས་པའི་ལྟག་ཆོད	A	5th of the fourteen (395)
+405	དྲུག་པ་འབྲས་བུ་མཚུངས་པ་ནི	འབྲས་བུ་མཚུངས་པ	A	6th of the fourteen (395)
+407	བསམ་ཚུལ་རྣམ་པ་གསུམ་སྟེ	བསམ་ཚུལ་རྣམ་པ་གསུམ	D	announced enumeration inside the 6th (405); may be content only
+407	བུམ་འབྲས་སྒྲ་ལ་མེད་ཟེར་ན་མ་གྲུབ	མ་གྲུབ་པ་ལྟར་སྣང	D	1st of the three ways (407)
+407	སྒྲ་འབྲས་བུམ་སོགས་མི་རྟག་ཕྱོགས་ལ་མེད	འགལ་བ་ལྟར་སྣང	D	2nd of the three ways (407)
+407	དེ་ཉིད་རྟགས་པ་ལའང་མེད་ཟེར་ན	ཐུན་མིན་མ་ངེས་ལྟར་སྣང	D	3rd of the three ways (407)
+407	བདུན་པ་ཆོས་མཐུན་པ་མཚུངས་པ་ནི	ཆོས་མཐུན་པ་མཚུངས་པ	A	7th of the fourteen (395)
+409	བརྒྱད་པ་ཆོས་མི་མཐུན་པ་མཚུངས་པ་ནི	ཆོས་མི་མཐུན་པ་མཚུངས་པ	A	8th of the fourteen (395)
+415	དགུ་པ་རྣམ་རྟོག་མཚུངས་པ་ནི	རྣམ་རྟོག་མཚུངས་པ	A	9th of the fourteen (395)
+417	བཅུ་པ་བྱེ་བྲག་མེད་པར་མཚུངས་པ་ནི	བྱེ་བྲག་མེད་པར་མཚུངས་པ	A	10th of the fourteen (395)
+425	བཅུ་གཅིག་པ་དམིགས་པ་མཚུངས་པ་ནི	དམིགས་པ་མཚུངས་པ	A	11th of the fourteen (395)
+429	བཅུ་གཉིས་པ་ཐེ་ཚོམ་མཚུངས་པ་ནི	ཐེ་ཚོམ་མཚུངས་པ	A	12th of the fourteen (395)
+431	བཅུ་གསུམ་པ་དོན་གྱིས་གོ་བ་མཚུངས	དོན་གྱིས་གོ་བ་མཚུངས་པ	A	13th of the fourteen (395)
+433	བཅུ་བཞི་པ་ཐལ་འགྱུར་དང་མཚུངས་པའི	ཐལ་འགྱུར་དང་མཚུངས་པའི་ལྟག་ཆོད	A	14th of the fourteen (395)
+433	ལྟག་ཆོད་ཀུན་ལ་དབྱེ་བ་དང་ལན་འདེབས	ལྟག་ཆོད་ཀུན་ལ་དབྱེ་བ་དང་ལན་འདེབས་ཚུལ	D	one-sentence closing remark on all fourteen; under ལྟག་ཆོད (393)
+435	ལྟག་ཆོད་བཅུ་བཞི་པོ་རྣམས་ལ་རྩོད	སྐྱོན་གསུམ	D	regrouping of the fourteen into three faults, after the 14th; summary or content classification
+435	ཕྲད་མ་ཕྲད། མཐུན་མི་མཐུན	ཕྱིན་ཅི་ལོག་སྐྱོན	D	1st of the three faults (435)
+435	ཐལ་འགྱུར་མཚུངས་པ་དང་དོན་གོ་སོགས	རྫུན	D	2nd of the three faults (435)
+435	མ་སྐྱེས་པ་དང་མཚུངས་པ་དང	འགལ་བའི་སྐྱོན	D	3rd of the three faults (435)
+441	ལྟག་ཆོད་བརྟགས་པའི་ལེའུ་སྟེ་དྲུག་པའོ	ལྟག་ཆོད་བརྟགས་པའི་ལེའུ	C	colophon of chapter 6
