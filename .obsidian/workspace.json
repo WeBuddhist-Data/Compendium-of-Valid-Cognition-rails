@@ -11,10 +11,17 @@
             "id": "4674e7e744a8a419",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།"
             }
           }
         ]
@@ -76,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 377.16708755493164
   },
   "right": {
     "id": "08fb4a0a47ab3b49",
@@ -178,7 +185,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200
+    "width": 200,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -189,11 +197,18 @@
       "templates:Insert template": false,
       "command-palette:Open command palette": false,
       "bases:Create new base": false,
-      "obsidian-git:Open Git source control": false
+      "obsidian-git:Open Git source control": false,
+      "gemini-scribe:Gemini Scribe: Agent Mode": false,
+      "footnote-list:Open footnote list": false
     }
   },
-  "active": "4674e7e744a8a419",
+  "active": "eb2538ea3fa47051",
   "lastOpenFiles": [
+    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
+    "gemini-scribe/Scheduled-Tasks/Runs",
+    "gemini-scribe/Skills",
+    "gemini-scribe/Background-Tasks",
+    "gemini-scribe/Agent-Sessions",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།.md",
     "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_རྣམ_བཤད__རྒྱལ_ཚབ_རྗེ_.md",
@@ -202,13 +217,8 @@
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་འགྲེལ་བཤད། ཇི་ནེནྡྲ་བུདྡྷི།.md",
     "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_མཆན_འགྲེལ_རིག_ལམ_རབ_གསལ_.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md",
-    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
     "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས་རྩ་བ་བོད་02.md",
     "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས_རྩ་བ_བོད_02_ཀ.md",
-    "gemini-scribe/Scheduled-Tasks/Runs",
-    "gemini-scribe/Skills",
-    "gemini-scribe/Background-Tasks",
-    "gemini-scribe/Agent-Sessions",
     "README.md",
     "gemini-scribe/Scheduled-Tasks/scheduled-tasks-state.json",
     "gemini-scribe/Prompts/example-expert.md",
@@ -228,7 +238,6 @@
     "4-SYSTEM/Skills/section-summary-raw/SKILL.md",
     "4-SYSTEM/Skills/root-text-frontmatter/SKILL.md",
     "4-SYSTEM/Skills/reference-frontmatter/SKILL.md",
-    "4-SYSTEM/Skills/property-creator/SKILL.md",
-    "4-SYSTEM/Skills/json-to-source-text/SKILL.md"
+    "4-SYSTEM/Skills/property-creator/SKILL.md"
   ]
 }
