@@ -4,24 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "76249e19698793fc",
+        "id": "065fa90256cc0429",
         "type": "tabs",
         "children": [
           {
-            "id": "4674e7e744a8a419",
+            "id": "5a028145f03432b7",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
+              "type": "empty",
+              "state": {},
               "icon": "lucide-file",
-              "title": "ཚད་མ་ཀུན་བཏུས། རྩ་བ།"
+              "title": "New tab"
             }
           }
         ]
@@ -185,8 +178,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -202,32 +194,31 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "5a028145f03432b7",
   "lastOpenFiles": [
-    "0-INBOX/temp/TX-rgyaltsab/long.pl",
-    "0-INBOX/temp/TX-rgyaltsab/sedeGW20M",
-    "0-INBOX/temp/TX-rgyaltsab/ctx.pl",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།",
+    "0-INBOX/temp/TX-rgyaltsab/source-snapshot.md",
     "0-INBOX/temp/TX-rgyaltsab/show.pl",
-    "0-INBOX/temp/TX-rgyaltsab/gap2.pl",
-    "0-INBOX/temp/TX-rgyaltsab/AHG2O5pl",
+    "0-INBOX/temp/TX-rgyaltsab/root-snapshot.md",
+    "0-INBOX/temp/TX-rgyaltsab/long.pl",
     "0-INBOX/temp/TX-rgyaltsab/gaps.pl",
+    "0-INBOX/temp/TX-rgyaltsab/gap2.pl",
+    "0-INBOX/temp/TX-rgyaltsab/ctx.pl",
+    "0-INBOX/temp/TX-rgyaltsab/common.pl",
     "0-INBOX/temp/TX-rgyaltsab/align.tsv",
     "0-INBOX/temp/TX-rgyaltsab/align.pl",
-    "0-INBOX/temp/TX-rgyaltsab/common.pl",
-    "0-INBOX/temp/TX-rgyaltsab/root-snapshot.md",
-    "0-INBOX/temp/TX-rgyaltsab/source-snapshot.md",
     "0-INBOX/temp/TX-rgyaltsab",
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
-    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
-    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c1-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c3-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c5-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c2-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c6-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c4-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/BRIEF.md",
     "0-INBOX/temp/TOC-tsad-gyaltsab/source-snapshot.md",
+    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c6-notes.md",
+    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c5-notes.md",
+    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c4-notes.md",
+    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c3-notes.md",
+    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c2-notes.md",
+    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c1-notes.md",
+    "0-INBOX/temp/TOC-tsad-gyaltsab/BRIEF.md",
     "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།.md",
     "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_རྣམ_བཤད__རྒྱལ_ཚབ_རྗེ_.md",
@@ -239,6 +230,7 @@
     "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས་རྩ་བ་བོད་02.md",
     "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས_རྩ་བ_བོད_02_ཀ.md",
     "README.md",
-    "gemini-scribe/Prompts/example-expert.md"
+    "gemini-scribe/Prompts/example-expert.md",
+    "CLAUDE.md"
   ]
 }
