@@ -13,7 +13,7 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
+                "file": "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,7 +21,7 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཚད་མ་ཀུན་བཏུས། རྩ་བ།"
+              "title": "ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transcluded"
             }
           }
         ]
@@ -202,21 +202,25 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "eb2538ea3fa47051",
+  "active": "4674e7e744a8a419",
   "lastOpenFiles": [
-    "0-INBOX/temp/TX-rgyaltsab/long.pl",
-    "0-INBOX/temp/TX-rgyaltsab/sedeGW20M",
-    "0-INBOX/temp/TX-rgyaltsab/ctx.pl",
-    "0-INBOX/temp/TX-rgyaltsab/show.pl",
-    "0-INBOX/temp/TX-rgyaltsab/gap2.pl",
-    "0-INBOX/temp/TX-rgyaltsab/AHG2O5pl",
-    "0-INBOX/temp/TX-rgyaltsab/gaps.pl",
-    "0-INBOX/temp/TX-rgyaltsab/align.tsv",
-    "0-INBOX/temp/TX-rgyaltsab/align.pl",
-    "0-INBOX/temp/TX-rgyaltsab/common.pl",
+    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
+    "0-INBOX/temp/TX-rgyaltsab/wguXLrbF",
+    "0-INBOX/temp/TX-rgyaltsab/verify.pl",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transclusion-notes.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/རྩ་བ། ཚད་མ་ཀུན་བཏུས་ཚིགས་རྐང་ཕྱེས་པ།.md",
+    "0-INBOX/temp/TX-rgyaltsab/notes-body.md.tmp.5064.48e21ec5ccb3",
+    "0-INBOX/temp/TX-rgyaltsab/crjjNgel",
+    "0-INBOX/temp/TX-rgyaltsab/rlRs1Bl1",
+    "0-INBOX/temp/TX-rgyaltsab/TwtWbDWb",
+    "0-INBOX/temp/TX-rgyaltsab/build.pl.tmp.5064.1cc2d4207c46",
+    "0-INBOX/temp/TX-rgyaltsab/build.pl.tmp.5064.24e9c0a8c587",
+    "0-INBOX/temp/TX-rgyaltsab/notes-body.md",
+    "0-INBOX/temp/TX-rgyaltsab/notes-body.md.tmp.5064.a27e119f5a50",
+    "0-INBOX/temp/TX-rgyaltsab/build.pl.tmp.5064.da6d43920b31",
     "0-INBOX/temp/TX-rgyaltsab/root-snapshot.md",
     "0-INBOX/temp/TX-rgyaltsab/source-snapshot.md",
-    "0-INBOX/temp/TX-rgyaltsab",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
     "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
     "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
@@ -228,17 +232,12 @@
     "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c4-notes.md",
     "0-INBOX/temp/TOC-tsad-gyaltsab/BRIEF.md",
     "0-INBOX/temp/TOC-tsad-gyaltsab/source-snapshot.md",
-    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།.md",
     "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_རྣམ_བཤད__རྒྱལ_ཚབ_རྗེ_.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྒྱན།.md",
     "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_རྒྱན_.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་འགྲེལ་བཤད། ཇི་ནེནྡྲ་བུདྡྷི།.md",
     "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_མཆན_འགྲེལ_རིག_ལམ_རབ_གསལ_.md",
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md",
-    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས་རྩ་བ་བོད་02.md",
-    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས_རྩ་བ_བོད_02_ཀ.md",
-    "README.md",
-    "gemini-scribe/Prompts/example-expert.md"
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md"
   ]
 }
