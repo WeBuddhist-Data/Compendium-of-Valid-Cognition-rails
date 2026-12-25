@@ -8,12 +8,12 @@
         "type": "tabs",
         "children": [
           {
-            "id": "4674e7e744a8a419",
+            "id": "ca5f14f253bf0070",
             "type": "leaf",
             "state": {
               "type": "markdown",
               "state": {
-                "file": "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
+                "file": "0-INBOX/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།-transcluded.md",
                 "mode": "source",
                 "source": false,
                 "backlinks": null,
@@ -21,10 +21,28 @@
                 "inlineTitle": null
               },
               "icon": "lucide-file",
-              "title": "ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transcluded"
+              "title": "ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།-transcluded"
+            }
+          },
+          {
+            "id": "aae5c941523deaa4",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "conflict-files-obsidian-git.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "conflict-files-obsidian-git"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -185,8 +203,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -202,42 +219,42 @@
       "footnote-list:Open footnote list": false
     }
   },
-  "active": "4674e7e744a8a419",
+  "active": "aae5c941523deaa4",
   "lastOpenFiles": [
-    "1-SOURCES/Text/ཚད་མ་ཀུན་བཏུས། རྩ་བ།.md",
-    "0-INBOX/temp/TX-rgyaltsab/wguXLrbF",
-    "0-INBOX/temp/TX-rgyaltsab/verify.pl",
-    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transclusion-notes.md",
-    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།-transcluded.md",
-    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/རྩ་བ། ཚད་མ་ཀུན་བཏུས་ཚིགས་རྐང་ཕྱེས་པ།.md",
-    "0-INBOX/temp/TX-rgyaltsab/notes-body.md.tmp.5064.48e21ec5ccb3",
-    "0-INBOX/temp/TX-rgyaltsab/crjjNgel",
-    "0-INBOX/temp/TX-rgyaltsab/rlRs1Bl1",
-    "0-INBOX/temp/TX-rgyaltsab/TwtWbDWb",
-    "0-INBOX/temp/TX-rgyaltsab/build.pl.tmp.5064.1cc2d4207c46",
-    "0-INBOX/temp/TX-rgyaltsab/build.pl.tmp.5064.24e9c0a8c587",
-    "0-INBOX/temp/TX-rgyaltsab/notes-body.md",
-    "0-INBOX/temp/TX-rgyaltsab/notes-body.md.tmp.5064.a27e119f5a50",
-    "0-INBOX/temp/TX-rgyaltsab/build.pl.tmp.5064.da6d43920b31",
-    "0-INBOX/temp/TX-rgyaltsab/root-snapshot.md",
-    "0-INBOX/temp/TX-rgyaltsab/source-snapshot.md",
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།.md",
-    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC Tree.md",
-    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ།/ཚད་མ་ཀུན་བཏུས་རྣམ་བཤད། རྒྱལ་ཚབ་རྗེ། TOC notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c1-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c3-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c5-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c2-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c6-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/parts/c4-notes.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/BRIEF.md",
-    "0-INBOX/temp/TOC-tsad-gyaltsab/source-snapshot.md",
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་མཆན་འགྲེལ་རིག་ལམ་རབ་གསལ།.md",
-    "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_རྣམ_བཤད__རྒྱལ_ཚབ_རྗེ_.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།-transcluded.md",
+    "conflict-files-obsidian-git.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་། TOC Tree.md",
+    "0-INBOX/temp/TX-rang/peek-verify.pl",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།-transclusion-notes.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།/རྩ་བ། རང་འགྲེལ་གྱི་དུམ་བུར་ཕྱེས་པ།.md",
+    "0-INBOX/temp/TX-rang/notes-body.md",
+    "0-INBOX/temp/TX-rang/patch.pl",
+    "0-INBOX/temp/TX-rang/stack.pl",
+    "0-INBOX/temp/TX-rang/placed.tsv",
+    "0-INBOX/temp/TX-rang/peek.pl",
+    "0-INBOX/temp/TX-rang/fix-1.tsv",
+    "0-INBOX/temp/TX-rang/NUHIQVxA",
+    "0-INBOX/temp/TX-rang/fix-2.tsv",
+    "0-INBOX/temp/TX-rang/fix-2.tsv.tmp.5064.d8766ffab5b2",
+    "0-INBOX/temp/TX-rang/verify.pl",
+    "0-INBOX/temp/TX-rang/brief.md",
+    "0-INBOX/temp/TX-rang/root-snapshot.md",
+    "0-INBOX/temp/TX-rang/source-snapshot.md",
+    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་། TOC notes.md",
+    "0-INBOX/temp/TOC-rang/parts/c2-notes.md",
+    "0-INBOX/temp/TOC-rang/parts/c1-notes.md",
+    "0-INBOX/temp/TOC-rang/parts/c3-notes.md",
+    "0-INBOX/temp/TOC-rang/BRIEF.md",
+    "0-INBOX/temp/TOC-rang/source-snapshot.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྒྱན།/ཚད་མ་ཀུན་བཏུས་རྒྱན།-transcluded.md",
     "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རྒྱན།.md",
-    "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_རྒྱན_.md",
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་འགྲེལ་བཤད། ཇི་ནེནྡྲ་བུདྡྷི།.md",
-    "1-SOURCES/Commentaries/ཚད_མ_ཀུན_བཏུས_མཆན_འགྲེལ_རིག_ལམ_རབ_གསལ_.md",
-    "1-SOURCES/Commentaries/ཚད་མ་ཀུན་བཏུས་རང་འགྲེལ། ཕྱོགས་གླང་།.md"
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྒྱན།/ཚད་མ་ཀུན་བཏུས་རྒྱན།-transclusion-notes.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྒྱན།/རྩ་བ། རྒྱན་གྱི་དུམ་བུར་ཕྱེས་པ།.md",
+    "0-INBOX/temp/TX-gyan/notes-body.md",
+    "0-INBOX/temp/TX-gyan/brief.md",
+    "0-INBOX/temp/TX-gyan/root-snapshot.md",
+    "0-INBOX/temp/TX-gyan/source-snapshot.md",
+    "0-INBOX/ཚད་མ་ཀུན་བཏུས་རྒྱན།/ཚད་མ་ཀུན་བཏུས་རྒྱན། TOC notes.md"
   ]
 }
